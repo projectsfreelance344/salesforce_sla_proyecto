@@ -1,0 +1,51 @@
+﻿Subject,Status,Priority,Origin,Categoria_Incidencia__c,Description
+Latencia elevada en sincronización de registros,Working,High,Phone,Falla Técnica / Sistema,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Ajuste de campo informativo en vista de registro,New,Medium,Phone,Solicitud de Cambio,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Actualización de catálogo de motivos de atención,Escalated,Medium,Email,Solicitud de Cambio,Caso registrado con evidencia inicial del comportamiento observado; se requiere validar configuración y registrar hallazgos.
+Aclaración de saldo en estado de cuenta mensual,Closed,High,Email,Facturación / Pagos,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Validación de estatus de pago aplicado en sistema,Closed,Medium,Web,Facturación / Pagos,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Solicitud de reenvío de comprobante fiscal vigente,Closed,Low,Email,Facturación / Pagos,Revisar dato
+Falla intermitente al exportar información a CSV,Closed,Low,Email,Falla Técnica / Sistema,Caso registrado con evidencia inicial del comportamiento observado; se requiere validar configuración y registrar hallazgos.
+Aclaración de saldo en estado de cuenta mensual,Working,High,Web,Facturación / Pagos,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Incorporación de filtro adicional en reporte semanal,Working,Low,Email,Solicitud de Cambio,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Aclaración de saldo en estado de cuenta mensual,Closed,Low,Phone,Facturación / Pagos,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Modificación de etiqueta operativa en formulario,Working,Low,Web,Solicitud de Cambio,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Bloqueo de cuenta tras intentos fallidos de ingreso,Working,Medium,Web,Acceso y Permisos,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Validación de estatus de pago aplicado en sistema,Closed,High,Web,Facturación / Pagos,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Solicitud de restablecimiento de credenciales de usuario,Closed,Medium,Email,Acceso y Permisos,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Actualización de catálogo de motivos de atención,New,Low,Web,Solicitud de Cambio,Caso registrado con evidencia inicial del comportamiento observado; se requiere validar configuración y registrar hallazgos.
+Falla intermitente al exportar información a CSV,Working,Medium,Phone,Falla Técnica / Sistema,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Solicitud de reenvío de comprobante fiscal vigente,Closed,Low,Phone,Facturación / Pagos,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Consulta de criterios de clasificación de prioridad,Closed,High,Email,Consulta Operativa,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Latencia elevada en sincronización de registros,Escalated,High,Phone,Falla Técnica / Sistema,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Modificación de etiqueta operativa en formulario,Closed,High,Web,Solicitud de Cambio,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Confirmación de reglas de cierre de ticket operativo,Closed,Low,Email,Consulta Operativa,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Actualización de catálogo de motivos de atención,Closed,Medium,Phone,Solicitud de Cambio,Revisar dato
+Validación de estatus de pago aplicado en sistema,Working,High,Web,Facturación / Pagos,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Modificación de etiqueta operativa en formulario,Working,Medium,Email,Solicitud de Cambio,Validar caso
+Verificación de estatus de seguimiento de incidencia,Escalated,Medium,Web,Consulta Operativa,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Latencia elevada en sincronización de registros,Working,Medium,Phone,Falla Técnica / Sistema,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Solicitud de restablecimiento de credenciales de usuario,Working,Medium,Phone,Acceso y Permisos,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Error al consultar reporte operativo en plataforma,Closed,Medium,Phone,Falla Técnica / Sistema,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Confirmación de reglas de cierre de ticket operativo,Working,Low,Phone,Consulta Operativa,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Validación de estatus de pago aplicado en sistema,Closed,Medium,Web,Facturación / Pagos,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Actualización de catálogo de motivos de atención,New,Low,Email,Solicitud de Cambio,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Error al consultar reporte operativo en plataforma,New,Low,Phone,Falla Técnica / Sistema,Revisar dato
+Verificación de estatus de seguimiento de incidencia,Closed,High,Phone,Consulta Operativa,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Ajuste de campo informativo en vista de registro,Working,Medium,Email,Solicitud de Cambio,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Solicitud de restablecimiento de credenciales de usuario,Working,Medium,Email,Acceso y Permisos,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Falla intermitente al exportar información a CSV,Closed,Medium,Phone,Falla Técnica / Sistema,Caso registrado con evidencia inicial del comportamiento observado; se requiere validar configuración y registrar hallazgos.
+Verificación de estatus de seguimiento de incidencia,Closed,Low,Web,Consulta Operativa,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Ajuste de permisos de lectura en módulo de consultas,Closed,Medium,Web,Acceso y Permisos,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Alta de perfil operativo para nuevo integrante,Closed,Medium,Web,Acceso y Permisos,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Consulta de criterios de clasificación de prioridad,New,Low,Email,Consulta Operativa,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Verificación de estatus de seguimiento de incidencia,Escalated,Medium,Phone,Consulta Operativa,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Ajuste de campo informativo en vista de registro,Working,High,Web,Solicitud de Cambio,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Falla intermitente al exportar información a CSV,Closed,Medium,Phone,Falla Técnica / Sistema,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Ajuste de campo informativo en vista de registro,Escalated,Low,Web,Solicitud de Cambio,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
+Confirmación de reglas de cierre de ticket operativo,Closed,High,Email,Consulta Operativa,Caso registrado con evidencia inicial del comportamiento observado; se requiere validar configuración y registrar hallazgos.
+Latencia elevada en sincronización de registros,New,Medium,Email,Falla Técnica / Sistema,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Solicitud de reenvío de comprobante fiscal vigente,Closed,Medium,Phone,Facturación / Pagos,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Bloqueo de sesión al generar resumen diario,Working,Low,Web,Falla Técnica / Sistema,Se reporta incidencia operativa recurrente que requiere revisión detallada del equipo de soporte para validar causa raíz.
+Falla intermitente al exportar información a CSV,Working,Low,Web,Falla Técnica / Sistema,Incidencia documentada por operación con impacto en tiempos de respuesta; se solicita atención y cierre controlado.
+Aclaración de saldo en estado de cuenta mensual,Working,Low,Web,Facturación / Pagos,El usuario indica afectación en el flujo diario y solicita diagnóstico técnico junto con seguimiento hasta su resolución.
