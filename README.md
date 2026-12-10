@@ -33,3 +33,13 @@ salesforce_sla_proyecto/
 ├── lote_50_casos.csv             # Lote preparado de 50 casos para ingesta
 ├── .gitignore                    # Exclusión de archivos locales, entornos y secretos
 └── README.md                     # Documentación técnica y de negocio del proyecto
+
+---
+
+## 🖼️ Vista Previa
+
+- **Tablero `Control Operativo & SLA`:**  
+  ![Tablero Control Operativo y SLA](docs/images/Captura%20de%20pantalla%202026-12-09%20211645.png)
+
+- **Reporte `Monitoreo Operativo y SLA de Casos`:**  
+  ![Reporte Monitoreo Operativo y SLA de Casos](docs/images/Captura%20de%20pantalla%202026-12-09%20211719.png)
